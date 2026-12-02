@@ -9,6 +9,7 @@
   - [Pós-release 1 — 07/10/2026](blog/2026-10-07-pos-release-1.md)
   - [Entre releases — 28/10/2026](blog/2026-10-28-entre-releases.md)
   - [Pré-release 2 — 18/11/2026](blog/2026-11-18-pre-release-2.md)
+  - [Pós-entrega — 02/12/2026](blog/2026-12-02-pos-entrega.md)
 
 <!--
 Toda vez que você criar uma entrada nova em blog/ (5x no semestre, uma por
